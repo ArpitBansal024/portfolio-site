@@ -1,0 +1,1 @@
+Your supplied CV is embedded as assets/resume.pdf. Replace it with a current public-safe PDF when needed.
